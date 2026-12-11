@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Savatcha 3D supermarket</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="start" class="box">
+  <h1>Savatcha supermarketi</h1>
+  <p>Kim bo‘lib kirasiz?</p>
+  <button data-role="buyer" data-size="10">Xaridor: kichik savatcha</button><button data-role="buyer" data-size="30">Xaridor: katta savatcha</button> <button data-role="seller">Sotuvchi</button>
+  <p>Yurish: W A S D yoki strelkalar. Atrofga qarash: sichqoncha bilan torting.</p>
+</div>
+<div id="top"></div>
+<canvas id="map" width="150" height="200"></canvas>
+<aside id="panel" class="box" hidden></aside>
+<div id="pad"><button data-k="KeyA">◀</button><button data-k="KeyW">▲</button><button data-k="KeyS">▼</button><button data-k="KeyD">▶</button></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
